@@ -8,7 +8,7 @@ Due to the large size of the dataset, the complete dataset is hosted separately 
 
 The dataset can be downloaded from:
 
-🤗 Hugging Face Dataset: [zsc-bdic/cigaretteData](https://huggingface.co/datasets/zsc-bdic/cigaretteData)
+🤗 Hugging Face Dataset: [zsc-bdic/cigaretteData](https://huggingface.co/datasets/zsc-bdic/cigarette)
 
 After downloading, extract `data.zip` to obtain the complete dataset.
 
